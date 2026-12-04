@@ -3,7 +3,7 @@
 **An offline-first Android accessibility application designed to assist visually impaired users through on-device AI, voice feedback, and accessible touch interactions.**
 
 <p align="center">
-  <img src="docs/screenshots/navai-logo.png" alt="NavAI Logo" width="160"/>
+  <img src="docs/screenshots/navai-logo.jpeg" alt="NavAI Logo" width="160"/>
 </p>
 
 <p align="center">
@@ -23,13 +23,13 @@ A key design principle behind NavAI is **offline-first functionality**. Its core
 ## Screenshots
 
 <p align="center">
-  <img src="docs/screenshots/welcome.png" width="250" alt="NavAI Welcome Screen"/>
-  <img src="docs/screenshots/navigation.png" width="250" alt="Camera Navigation"/>
+  <img src="docs/screenshots/welcome.jpeg" width="250" alt="NavAI Welcome Screen"/>
+  <img src="docs/screenshots/navigation.jpeg" width="250" alt="Camera Navigation"/>
 </p>
 
 <p align="center">
-  <img src="docs/screenshots/ocr.png" width="250" alt="Text Reading"/>
-  <img src="docs/screenshots/interface.png" width="250" alt="NavAI Interface"/>
+  <img src="docs/screenshots/ocr.jpeg" width="250" alt="Text Reading"/>
+  <img src="docs/screenshots/interface.jpeg" width="250" alt="NavAI Interface"/>
 </p>
 
 *Replace these image paths with the filenames of your actual screenshots.*
