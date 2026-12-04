@@ -3,7 +3,7 @@
 **An offline-first Android accessibility application designed to assist visually impaired users through on-device AI, voice feedback, and accessible touch interactions.**
 
 <p align="center">
-  <img src="docs/screenshots/navai-logo.jpeg" alt="NavAI Logo" width="160"/>
+  <img src="docs/screenshots/navai-logo.png" alt="NavAI Logo" width="160"/>
 </p>
 
 <p align="center">
